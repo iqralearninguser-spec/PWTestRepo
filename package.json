@@ -1,20 +1,16 @@
 {
   "name": "playwright-login-demo",
   "version": "1.0.0",
-  "description": "Playwright + TypeScript + Mocha login automation example",
+  "description": "Playwright + TypeScript login automation example",
   "scripts": {
-    "test": "mocha",
-    "test:headed": "cross-env HEADED=true mocha",
+    "test": "playwright test",
+    "test:headed": "cross-env HEADED=true playwright test",
     "install:browsers": "npx playwright install chromium"
   },
   "devDependencies": {
     "@playwright/test": "^1.44.0",
-    "@types/mocha": "^10.0.6",
     "@types/node": "^20.19.39",
     "cross-env": "^10.1.0",
-    "mocha": "^10.4.0",
-    "playwright": "^1.44.0",
-    "ts-node": "^10.9.2",
     "typescript": "^5.4.5"
   }
 }
