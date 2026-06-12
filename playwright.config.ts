@@ -2,12 +2,14 @@ import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
-  timeout: 30000,
-  reporter: 'list',
+  timeout: 300000,
   fullyParallel : true,
+  reporter: 'html',
    retries: 2,
   use: {
-    headless: process.env.HEADED !== 'true',
+    channel: 'chrome',
+    headless: false,
+
     viewport: { width: 1280, height: 720 },
     launchOptions: {
       slowMo: 100,

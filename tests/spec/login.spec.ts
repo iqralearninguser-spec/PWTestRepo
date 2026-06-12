@@ -4,13 +4,13 @@ import {testData} from "../../data/testData"
 
 const {userName , password , invalidPassword} = testData
 
-test.describe("Login scenarios " , ()=>
+test.describe("Login scenarios" , ()=>
 {
 
    test.beforeEach("Open Browser" , async({page})=>
     {
     let loginPage = new LoginPageUpdated(page);
-    loginPage.naviagetToHomeScreen()
+    await loginPage.naviagetToHomeScreen()
 
     }) 
 

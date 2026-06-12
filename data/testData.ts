@@ -2,6 +2,6 @@
 export const testData = 
 {
    userName :"tomsmith" , 
-    password : "tomsmithSuperSecretPassword!" ,
+    password : "SuperSecretPassword!" ,
     invalidPassword : "abc"
 }

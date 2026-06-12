@@ -44,7 +44,8 @@ export class LoginPageUpdated
 
     async assertLoginError()
     {
-        await expect(this.loginElements.elemPageFlash()).toContainText("Your username is invalid!")
+       const message = (await this.loginElements.elemPageFlash().textContent())?.trim();
+       await expect(message).toContain("Your password is invalid!");
     }
 
 
